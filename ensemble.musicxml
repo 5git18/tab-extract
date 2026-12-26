@@ -4,7 +4,7 @@
   <work>
     <work-title>LIVE in KOREA · Intro</work-title>
   </work>
-  <movement-title>LIVE in KOREA · Intro / 四声部校对稿 v0.2</movement-title>
+  <movement-title>LIVE in KOREA · Intro / 四声部校对稿 v0.3</movement-title>
   <identification>
     <encoding>
       <software>tab-extract / reviewed transcription</software>
@@ -371,8 +371,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>1</string>
-            <fret color="#A84813">3</fret>
+            <string>3</string>
+            <fret color="#A84813">12</fret>
           </technical>
         </notations>
       </note>
@@ -391,8 +391,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>2</string>
-            <fret color="#A84813">3</fret>
+            <string>4</string>
+            <fret color="#A84813">12</fret>
           </technical>
         </notations>
       </note>
@@ -410,8 +410,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>3</string>
-            <fret color="#A84813">4</fret>
+            <string>5</string>
+            <fret color="#A84813">14</fret>
           </technical>
         </notations>
       </note>
@@ -421,18 +421,19 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>36</duration>
         <tie type="stop" />
         <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
           <tied type="start" />
           <technical>
-            <string>1</string>
-            <fret color="#A84813">3</fret>
+            <string>3</string>
+            <fret color="#A84813">12</fret>
           </technical>
         </notations>
       </note>
@@ -443,18 +444,19 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>36</duration>
         <tie type="stop" />
         <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
           <tied type="start" />
           <technical>
-            <string>2</string>
-            <fret color="#A84813">3</fret>
+            <string>4</string>
+            <fret color="#A84813">12</fret>
           </technical>
         </notations>
       </note>
@@ -464,20 +466,88 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>36</duration>
         <tie type="stop" />
         <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
           <tied type="start" />
           <technical>
-            <string>3</string>
-            <fret color="#A84813">4</fret>
+            <string>5</string>
+            <fret color="#A84813">14</fret>
           </technical>
         </notations>
+      </note>
+      <note dynamics="77.78" color="#A84813">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>9</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <dot />
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">12</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="77.78" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>9</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <dot />
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">12</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="77.78" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>9</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <dot />
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">14</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>32nd</type>
       </note>
     </measure>
     <measure number="I3" implicit="yes">
@@ -492,211 +562,12 @@
           <rehearsal>I3</rehearsal>
         </direction-type>
       </direction>
-      <sound tempo="78.406" />
-      <note dynamics="77.78" color="#A84813">
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>72</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>half</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>1</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>72</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>half</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>2</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>72</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>half</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">4</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>1</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>2</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">4</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>32nd</type>
-        <stem>down</stem>
-        <beam number="1">end</beam>
-        <beam number="2">backward hook</beam>
-        <beam number="3">backward hook</beam>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>1</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>32nd</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>2</string>
-            <fret color="#A84813">3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="77.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>32nd</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">4</fret>
-          </technical>
-        </notations>
-      </note>
+      <sound tempo="76.506" />
       <note>
         <rest />
-        <duration>3</duration>
+        <duration>96</duration>
         <voice>1</voice>
-        <type>32nd</type>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <voice>1</voice>
-        <type>16th</type>
+        <type>whole</type>
       </note>
     </measure>
     <measure number="P" implicit="yes">
@@ -711,29 +582,26 @@
           <rehearsal>P · 弱起</rehearsal>
         </direction-type>
       </direction>
-      <sound tempo="156.047" />
-      <note>
-        <rest />
-        <duration>6</duration>
-        <voice>1</voice>
-        <type>16th</type>
-      </note>
+      <sound tempo="173.16" />
+      <direction placement="above">
+        <direction-type>
+          <words>D 下拨，U 上拨，问号待核</words>
+        </direction-type>
+      </direction>
       <note dynamics="120.0">
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>24</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>1</string>
             <fret>0</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -743,14 +611,11 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>24</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>2</string>
             <fret>0</fret>
@@ -763,14 +628,11 @@
           <step>F</step>
           <octave>3</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>24</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>4</string>
             <fret>2</fret>
@@ -784,14 +646,11 @@
           <alter>-1</alter>
           <octave>2</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>24</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>5</string>
             <fret>0</fret>
@@ -799,83 +658,6 @@
           <articulations>
             <accent />
           </articulations>
-        </notations>
-      </note>
-      <note dynamics="120.0">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>1</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="120.0">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="120.0">
-        <chord />
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="120.0">
-        <chord />
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>5</string>
-            <fret>0</fret>
-          </technical>
         </notations>
       </note>
       <note dynamics="102.22" color="#A84813">
@@ -887,11 +669,12 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
+        <beam number="1">begin</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">4</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -929,6 +712,58 @@
           </technical>
         </notations>
       </note>
+      <note dynamics="92.22" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <technical>
+            <string>6</string>
+            <fret color="#A84813">2</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="92.22" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="92.22" color="#A84813">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">4</fret>
+          </technical>
+        </notations>
+      </note>
     </measure>
     <measure number="1" implicit="no">
       <attributes>
@@ -956,14 +791,16 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">begin</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret>4</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -973,9 +810,9 @@
           <step>G</step>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -990,9 +827,9 @@
           <step>C</step>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -1002,6 +839,41 @@
           <articulations>
             <accent />
           </articulations>
+        </notations>
+      </note>
+      <note dynamics="86.67" color="#A84813">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">2</fret>
+            <other-technical>D?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="86.67" color="#A84813">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">4</fret>
+          </technical>
         </notations>
       </note>
       <note>
@@ -1534,30 +1406,71 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <string>3</string>
-            <fret color="#A84813">7</fret>
+            <string>4</string>
+            <fret color="#A84813">12</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="96.67" color="#A84813">
+      <direction placement="above">
+        <direction-type>
+          <words>b2r</words>
+        </direction-type>
+      </direction>
+      <note dynamics="96.67">
         <pitch>
-          <step>F</step>
+          <step>A</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>3</string>
-            <fret color="#A84813">9</fret>
+            <fret>12</fret>
+            <down-bow />
+            <bend>
+              <bend-alter>2</bend-alter>
+            </bend>
+            <bend>
+              <bend-alter>-2</bend-alter>
+              <release />
+            </bend>
           </technical>
         </notations>
       </note>
-      <note dynamics="94.44" color="#A84813">
+      <note dynamics="96.67">
         <pitch>
-          <step>E</step>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>3</string>
+            <fret>12</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+      </note>
+      <note dynamics="92.22" color="#A84813">
+        <pitch>
+          <step>B</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
@@ -1565,80 +1478,66 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <beam number="1">begin</beam>
         <notations>
           <technical>
             <string>3</string>
-            <fret color="#A84813">7</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="92.22" color="#A84813">
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <beam number="1">end</beam>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">9</fret>
+            <fret color="#A84813">14</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
     </measure>
     <measure number="7" implicit="no">
       <sound tempo="176.991" />
-      <note dynamics="108.89" color="#A84813">
+      <direction placement="above">
+        <direction-type>
+          <words>b2r</words>
+        </direction-type>
+      </direction>
+      <note dynamics="108.89">
         <pitch>
-          <step>F</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>48</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>3</string>
-            <fret color="#A84813">9</fret>
+            <fret>14</fret>
+            <down-bow />
+            <bend>
+              <bend-alter>2</bend-alter>
+            </bend>
+            <bend>
+              <bend-alter>-2</bend-alter>
+              <release />
+            </bend>
           </technical>
         </notations>
       </note>
-      <note dynamics="97.78" color="#A84813">
+      <note dynamics="108.89">
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">9</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="92.22" color="#A84813">
-        <pitch>
-          <step>F</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
+          <tied type="stop" />
           <technical>
             <string>3</string>
-            <fret color="#A84813">9</fret>
+            <fret>14</fret>
           </technical>
         </notations>
       </note>
@@ -2098,10 +1997,11 @@
           <step>G</step>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>18</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
@@ -2117,10 +2017,11 @@
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>18</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
@@ -2136,10 +2037,11 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>18</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
+        <dot />
         <stem>down</stem>
         <notations>
           <tied type="stop" />
@@ -2148,6 +2050,12 @@
             <fret color="#A84813">4</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
       </note>
       <note dynamics="91.11" color="#A84813">
         <pitch>
@@ -2162,6 +2070,7 @@
           <technical>
             <string>4</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2207,15 +2116,15 @@
           <step>G</step>
           <octave>3</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
           <technical>
             <string>4</string>
             <fret color="#A84813">4</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2225,12 +2134,13 @@
           <step>C</step>
           <octave>3</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
@@ -2238,6 +2148,44 @@
           <articulations>
             <accent />
           </articulations>
+        </notations>
+      </note>
+      <note dynamics="94.44" color="#A84813">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="83.33" color="#A84813">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <slide type="start" number="4" line-type="solid" />
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">4</fret>
+            <other-technical>D?</other-technical>
+          </technical>
         </notations>
       </note>
       <note dynamics="95.56" color="#A84813">
@@ -2250,10 +2198,12 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">7</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -2269,6 +2219,7 @@
         <type>eighth</type>
         <stem>down</stem>
         <notations>
+          <slide type="stop" number="4" line-type="solid" />
           <technical>
             <string>4</string>
             <fret color="#A84813">7</fret>
@@ -2307,6 +2258,7 @@
           <technical>
             <string>3</string>
             <fret color="#A84813">7</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2359,6 +2311,7 @@
           <technical>
             <string>4</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2413,6 +2366,7 @@
           <technical>
             <string>4</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2452,7 +2406,7 @@
       </note>
       <note dynamics="95.56" color="#A84813">
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
@@ -2465,7 +2419,28 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>5</string>
+            <string>6</string>
+            <fret color="#A84813">8</fret>
+            <other-technical>U?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="95.56" color="#A84813">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>6</string>
             <fret color="#A84813">8</fret>
           </technical>
         </notations>
@@ -2473,7 +2448,7 @@
       <note dynamics="95.56" color="#A84813">
         <chord />
         <pitch>
-          <step>D</step>
+          <step>G</step>
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
@@ -2485,8 +2460,9 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>6</string>
+            <string>5</string>
             <fret color="#A84813">8</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -2496,11 +2472,13 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>16th</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
         <notations>
           <tied type="stop" />
           <technical>
@@ -2509,25 +2487,11 @@
           </technical>
         </notations>
       </note>
-      <note dynamics="95.56" color="#A84813">
-        <chord />
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>24</duration>
-        <tie type="stop" />
+      <note>
+        <rest />
+        <duration>6</duration>
         <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>6</string>
-            <fret color="#A84813">8</fret>
-          </technical>
-        </notations>
+        <type>16th</type>
       </note>
       <note dynamics="101.11" color="#A84813">
         <pitch>
@@ -2542,6 +2506,7 @@
           <technical>
             <string>4</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -5416,10 +5381,32 @@
           <alter>-1</alter>
           <octave>5</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>36</duration>
+        <tie type="stop" />
+        <tie type="start" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot />
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <tied type="start" />
+          <technical>
+            <string>1</string>
+            <fret>17</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="112.22">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
-        <type>half</type>
+        <type>16th</type>
         <stem>down</stem>
         <notations>
           <tied type="stop" />
@@ -5428,6 +5415,12 @@
             <fret>17</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
       </note>
       <note dynamics="102.22" color="#A84813">
         <pitch>
@@ -8977,6 +8970,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">begin</beam>
         <notations>
           <technical>
             <string>1</string>
@@ -9002,17 +8996,75 @@
           </technical>
         </notations>
       </note>
-      <note>
-        <rest />
+      <note dynamics="84.44" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <technical>
+            <string>1</string>
+            <fret color="#A84813">14</fret>
+          </technical>
+        </notations>
       </note>
-      <note>
-        <rest />
+      <note dynamics="84.44" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>12</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">15</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="81.11" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <string>1</string>
+            <fret color="#A84813">14</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="81.11" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">15</fret>
+          </technical>
+        </notations>
       </note>
       <note dynamics="106.67" color="#A84813">
         <pitch>
@@ -9023,6 +9075,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
         <notations>
           <technical>
             <string>1</string>
@@ -9662,7 +9715,7 @@
           </technical>
         </notations>
       </note>
-      <note dynamics="92.22" color="#A84813">
+      <note dynamics="92.22">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
@@ -9675,11 +9728,11 @@
         <notations>
           <technical>
             <string>1</string>
-            <fret color="#A84813">17</fret>
+            <fret>17</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="92.22" color="#A84813">
+      <note dynamics="92.22">
         <chord />
         <pitch>
           <step>G</step>
@@ -9692,7 +9745,7 @@
         <notations>
           <technical>
             <string>2</string>
-            <fret color="#A84813">19</fret>
+            <fret>19</fret>
           </technical>
         </notations>
       </note>
@@ -10068,10 +10121,12 @@
           <octave>5</octave>
         </pitch>
         <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>1</string>
             <fret>12</fret>
@@ -10081,11 +10136,50 @@
     </measure>
     <measure number="57" implicit="no">
       <sound tempo="186.625" />
+      <note dynamics="102.22">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>36</duration>
+        <tie type="stop" />
+        <tie type="start" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot />
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <tied type="start" />
+          <technical>
+            <string>1</string>
+            <fret>12</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="102.22">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>1</string>
+            <fret>12</fret>
+          </technical>
+        </notations>
+      </note>
       <note>
         <rest />
-        <duration>48</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>half</type>
+        <type>16th</type>
       </note>
       <note dynamics="88.89">
         <pitch>
@@ -10110,12 +10204,10 @@
           <octave>5</octave>
         </pitch>
         <duration>24</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>1</string>
             <fret>12</fret>
@@ -10125,23 +10217,29 @@
     </measure>
     <measure number="58" implicit="no">
       <sound tempo="188.383" />
-      <note dynamics="113.33">
+      <note dynamics="83.33" color="#A84813">
         <pitch>
-          <step>F</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
-        <duration>24</duration>
-        <tie type="stop" />
+        <duration>18</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
+        <dot />
         <stem>down</stem>
         <notations>
-          <tied type="stop" />
           <technical>
-            <string>1</string>
-            <fret>12</fret>
+            <string>2</string>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
       </note>
       <note dynamics="135.56">
         <pitch>
@@ -11079,6 +11177,11 @@
     </measure>
     <measure number="66" implicit="no">
       <sound tempo="187.5" />
+      <direction placement="above">
+        <direction-type>
+          <words>D 下拨，U 上拨，问号待核</words>
+        </direction-type>
+      </direction>
       <note dynamics="94.44">
         <pitch>
           <step>F</step>
@@ -11138,11 +11241,12 @@
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
         <notations>
           <technical>
             <string>3</string>
@@ -11159,8 +11263,8 @@
         <voice>1</voice>
         <type>16th</type>
         <stem>down</stem>
-        <beam number="1">begin</beam>
-        <beam number="2">begin</beam>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
         <notations>
           <technical>
             <string>3</string>
@@ -11180,20 +11284,34 @@
         <voice>1</voice>
         <type>16th</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
-        <beam number="2">end</beam>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">11</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
-      <note>
-        <rest />
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">11</fret>
+            <other-technical>U?</other-technical>
+          </technical>
+        </notations>
       </note>
       <note dynamics="92.22" color="#A84813">
         <pitch>
@@ -11204,10 +11322,13 @@
         <voice>1</voice>
         <type>16th</type>
         <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">11</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -11216,15 +11337,36 @@
           <step>G</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
-        <beam number="1">begin</beam>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">11</fret>
+            <up-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">11</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -11233,22 +11375,62 @@
           <step>G</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">11</fret>
+            <up-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">11</fret>
+            <other-technical>D?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="90.0" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+            <up-bow />
           </technical>
         </notations>
       </note>
     </measure>
     <measure number="67" implicit="no">
       <sound tempo="186.047" />
-      <note dynamics="90.0" color="#A84813">
+      <note dynamics="93.33">
         <pitch>
           <step>F</step>
           <octave>4</octave>
@@ -11262,11 +11444,15 @@
         <notations>
           <technical>
             <string>3</string>
-            <fret color="#A84813">9</fret>
+            <fret>9</fret>
+            <down-bow />
           </technical>
+          <articulations>
+            <accent />
+          </articulations>
         </notations>
       </note>
-      <note dynamics="93.33">
+      <note dynamics="73.33" color="#A84813">
         <pitch>
           <step>F</step>
           <octave>4</octave>
@@ -11280,11 +11466,9 @@
         <notations>
           <technical>
             <string>3</string>
-            <fret>9</fret>
+            <fret color="#A84813">9</fret>
+            <other-technical>U?</other-technical>
           </technical>
-          <articulations>
-            <accent />
-          </articulations>
         </notations>
       </note>
       <note dynamics="94.44" color="#A84813">
@@ -11302,6 +11486,7 @@
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -11320,6 +11505,7 @@
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <up-bow />
           </technical>
         </notations>
       </note>
@@ -11328,15 +11514,17 @@
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -11350,11 +11538,31 @@
         <type>16th</type>
         <stem>down</stem>
         <beam number="1">continue</beam>
-        <beam number="2">begin</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <up-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -11373,14 +11581,28 @@
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <up-bow />
           </technical>
         </notations>
       </note>
-      <note>
-        <rest />
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+            <other-technical>D?</other-technical>
+          </technical>
+        </notations>
       </note>
       <note dynamics="90.0" color="#A84813">
         <pitch>
@@ -11391,12 +11613,13 @@
         <voice>1</voice>
         <type>16th</type>
         <stem>down</stem>
-        <beam number="1">begin</beam>
-        <beam number="2">forward hook</beam>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <up-bow />
           </technical>
         </notations>
       </note>
@@ -11405,15 +11628,36 @@
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -11422,15 +11666,36 @@
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         <notations>
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -11445,34 +11710,59 @@
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
+          <slide type="start" number="3" line-type="solid" />
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
     </measure>
     <measure number="68" implicit="no">
       <sound tempo="188.088" />
-      <note dynamics="95.56">
+      <note dynamics="95.56" color="#A84813">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <stem>down</stem>
         <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         <notations>
+          <slide type="stop" number="3" line-type="solid" />
           <technical>
-            <string>2</string>
-            <fret>10</fret>
+            <string>3</string>
+            <fret color="#A84813">14</fret>
+            <down-bow />
           </technical>
           <articulations>
             <accent />
           </articulations>
+        </notations>
+      </note>
+      <note dynamics="73.33" color="#A84813">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">14</fret>
+            <other-technical>U?</other-technical>
+          </technical>
         </notations>
       </note>
       <note dynamics="100.0" color="#A84813">
@@ -11488,8 +11778,9 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <string>2</string>
-            <fret color="#A84813">10</fret>
+            <string>3</string>
+            <fret color="#A84813">14</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -11506,8 +11797,8 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <string>2</string>
-            <fret color="#A84813">10</fret>
+            <string>3</string>
+            <fret color="#A84813">14</fret>
           </technical>
         </notations>
       </note>
@@ -11524,8 +11815,8 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <string>2</string>
-            <fret color="#A84813">10</fret>
+            <string>3</string>
+            <fret color="#A84813">14</fret>
           </technical>
         </notations>
       </note>
@@ -13883,6 +14174,11 @@
       <sound tempo="186.48" />
       <direction placement="above">
         <direction-type>
+          <words>D 下拨，U 上拨，问号待核</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
           <words>~</words>
         </direction-type>
       </direction>
@@ -13890,58 +14186,6 @@
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>48</duration>
-        <voice>1</voice>
-        <type>half</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>15</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="92.22">
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>15</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="93.33">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>17</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="80" implicit="no">
-      <sound tempo="186.625" />
-      <note dynamics="93.33">
-        <pitch>
-          <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>36</duration>
@@ -13952,7 +14196,170 @@
         <notations>
           <technical>
             <string>2</string>
+            <fret>15</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="92.22" color="#A84813">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="start" />
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">15</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="92.22" color="#A84813">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">15</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="93.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">14</fret>
+            <other-technical>U?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="93.33" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">14</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="85.56" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">14</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="65.56" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notehead>x</notehead>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">14</fret>
+            <other-technical>U?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest />
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="80" implicit="no">
+      <sound tempo="186.625" />
+      <note dynamics="93.33">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>2</string>
             <fret>17</fret>
+            <down-bow />
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="75.56" color="#A84813">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">17</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -13966,11 +14373,13 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
         <notations>
           <tied type="start" />
           <technical>
             <string>2</string>
             <fret>17</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -14448,34 +14857,9 @@
         </pitch>
         <duration>12</duration>
         <tie type="stop" />
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-          <technical>
-            <string>3</string>
-            <fret color="#A84813">2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="68.89" color="#A84813">
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>3</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>32nd</type>
-        <stem>down</stem>
-        <beam number="1">end</beam>
-        <beam number="2">backward hook</beam>
-        <beam number="3">backward hook</beam>
         <notations>
           <tied type="stop" />
           <technical>
@@ -14510,9 +14894,9 @@
       </note>
       <note>
         <rest />
-        <duration>3</duration>
+        <duration>6</duration>
         <voice>1</voice>
-        <type>32nd</type>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="P" implicit="yes">
@@ -14522,12 +14906,6 @@
           <beat-type>4</beat-type>
         </time>
       </attributes>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <voice>1</voice>
-        <type>16th</type>
-      </note>
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
@@ -14541,14 +14919,12 @@
           <alter>-1</alter>
           <octave>2</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>36</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <dot />
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>5</string>
             <fret>0</fret>
@@ -14564,14 +14940,12 @@
           <step>F</step>
           <octave>3</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>36</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <dot />
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>4</string>
             <fret>2</fret>
@@ -14585,14 +14959,12 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>36</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <dot />
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>3</string>
             <fret>2</fret>
@@ -14605,92 +14977,12 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
+        <duration>36</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>quarter</type>
         <dot />
         <stem>down</stem>
         <notations>
-          <tied type="start" />
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="115.56">
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>5</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="115.56">
-        <chord />
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="115.56">
-        <chord />
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="115.56">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
           <technical>
             <string>2</string>
             <fret>0</fret>
@@ -14715,7 +15007,6 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <beam number="1">end</beam>
         <notations>
           <technical>
             <string>6</string>
@@ -17104,7 +17395,7 @@
           <technical>
             <string>5</string>
             <fret>0</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -17186,7 +17477,7 @@
           <technical>
             <string>5</string>
             <fret>2</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
           <articulations>
             <accent />
@@ -17295,7 +17586,7 @@
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -17453,7 +17744,7 @@
           <technical>
             <string>4</string>
             <fret color="#A84813">0</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -17515,7 +17806,7 @@
           <technical>
             <string>5</string>
             <fret>2</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -18957,8 +19248,8 @@
         <beam number="1">begin</beam>
         <notations>
           <technical>
-            <string>5</string>
-            <fret color="#A84813">2</fret>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
@@ -18974,8 +19265,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret color="#A84813">2</fret>
+            <string>5</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
@@ -18991,8 +19282,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>2</string>
-            <fret color="#A84813">0</fret>
+            <string>4</string>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19008,8 +19299,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>1</string>
-            <fret color="#A84813">0</fret>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19019,12 +19310,16 @@
           <root-alter>-1</root-alter>
         </root>
         <kind text="5">power</kind>
+        <bass>
+          <bass-step>D</bass-step>
+          <bass-alter>-1</bass-alter>
+        </bass>
       </harmony>
-      <note dynamics="103.33">
+      <note dynamics="103.33" color="#A84813">
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>2</octave>
+          <octave>3</octave>
         </pitch>
         <duration>12</duration>
         <tie type="start" />
@@ -19036,14 +19331,14 @@
           <tied type="start" />
           <technical>
             <string>6</string>
-            <fret>1</fret>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="103.33">
+      <note dynamics="103.33" color="#A84813">
         <chord />
         <pitch>
-          <step>D</step>
+          <step>G</step>
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
@@ -19056,16 +19351,16 @@
           <tied type="start" />
           <technical>
             <string>5</string>
-            <fret>3</fret>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="103.33">
+      <note dynamics="103.33" color="#A84813">
         <chord />
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>3</octave>
+          <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <tie type="start" />
@@ -19076,15 +19371,15 @@
           <tied type="start" />
           <technical>
             <string>4</string>
-            <fret>3</fret>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="103.33">
+      <note dynamics="103.33" color="#A84813">
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>2</octave>
+          <octave>3</octave>
         </pitch>
         <duration>24</duration>
         <tie type="stop" />
@@ -19095,31 +19390,11 @@
           <tied type="stop" />
           <technical>
             <string>6</string>
-            <fret>1</fret>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="103.33">
-        <chord />
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>24</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>5</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="103.33">
+      <note dynamics="103.33" color="#A84813">
         <chord />
         <pitch>
           <step>G</step>
@@ -19134,8 +19409,28 @@
         <notations>
           <tied type="stop" />
           <technical>
+            <string>5</string>
+            <fret color="#A84813">8</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="103.33" color="#A84813">
+        <chord />
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
             <string>4</string>
-            <fret>3</fret>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
       </note>
@@ -19144,25 +19439,11 @@
           <root-step>F</root-step>
         </root>
         <kind text="5">power</kind>
+        <bass>
+          <bass-step>C</bass-step>
+        </bass>
       </harmony>
-      <note dynamics="110.0">
-        <pitch>
-          <step>F</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>6</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="110.0">
-        <chord />
+      <note dynamics="110.0" color="#A84813">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -19173,12 +19454,12 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret>2</fret>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="110.0">
+      <note dynamics="110.0" color="#A84813">
         <chord />
         <pitch>
           <step>F</step>
@@ -19190,8 +19471,25 @@
         <stem>down</stem>
         <notations>
           <technical>
+            <string>5</string>
+            <fret color="#A84813">7</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="110.0" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
             <string>4</string>
-            <fret>2</fret>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19218,8 +19516,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret>0</fret>
+            <string>6</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19236,8 +19534,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>5</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19254,8 +19552,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <string>4</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19272,8 +19570,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>2</string>
-            <fret>3</fret>
+            <string>3</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19366,8 +19664,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>5</string>
-            <fret>0</fret>
+            <string>6</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19386,8 +19684,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>5</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19406,8 +19704,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <string>4</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19426,8 +19724,8 @@
         <notations>
           <tied type="start" />
           <technical>
-            <string>2</string>
-            <fret>3</fret>
+            <string>3</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19445,8 +19743,8 @@
         <notations>
           <tied type="stop" />
           <technical>
-            <string>5</string>
-            <fret>0</fret>
+            <string>6</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19465,8 +19763,8 @@
         <notations>
           <tied type="stop" />
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>5</string>
+            <fret>5</fret>
           </technical>
         </notations>
       </note>
@@ -19485,8 +19783,8 @@
         <notations>
           <tied type="stop" />
           <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <string>4</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19505,8 +19803,8 @@
         <notations>
           <tied type="stop" />
           <technical>
-            <string>2</string>
-            <fret>3</fret>
+            <string>3</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19530,8 +19828,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret>2</fret>
+            <string>6</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19547,8 +19845,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>2</fret>
+            <string>5</string>
+            <fret>7</fret>
           </technical>
         </notations>
       </note>
@@ -19564,8 +19862,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>2</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>9</fret>
           </technical>
         </notations>
       </note>
@@ -19581,8 +19879,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>1</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>9</fret>
           </technical>
         </notations>
       </note>
@@ -19608,8 +19906,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret color="#A84813">2</fret>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
@@ -19625,8 +19923,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret color="#A84813">2</fret>
+            <string>5</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
@@ -19642,8 +19940,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>2</string>
-            <fret color="#A84813">0</fret>
+            <string>4</string>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19659,14 +19957,98 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>1</string>
-            <fret color="#A84813">0</fret>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
       <note dynamics="90.0" color="#A84813">
         <pitch>
           <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="90.0" color="#A84813">
+        <chord />
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">7</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="90.0" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">9</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="90.0" color="#A84813">
+        <chord />
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="97.78" color="#A84813">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="97.78" color="#A84813">
+        <chord />
+        <pitch>
+          <step>F</step>
           <octave>3</octave>
         </pitch>
         <duration>24</duration>
@@ -19676,15 +20058,15 @@
         <notations>
           <technical>
             <string>5</string>
-            <fret color="#A84813">2</fret>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="90.0" color="#A84813">
+      <note dynamics="97.78" color="#A84813">
         <chord />
         <pitch>
-          <step>F</step>
-          <octave>3</octave>
+          <step>C</step>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <voice>1</voice>
@@ -19693,91 +20075,7 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret color="#A84813">2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="90.0" color="#A84813">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret color="#A84813">0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="90.0" color="#A84813">
-        <chord />
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret color="#A84813">0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="97.78" color="#A84813">
-        <pitch>
-          <step>C</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>5</string>
-            <fret color="#A84813">2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="97.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret color="#A84813">2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="97.78" color="#A84813">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret color="#A84813">0</fret>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19793,8 +20091,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>1</string>
-            <fret color="#A84813">0</fret>
+            <string>3</string>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -19806,12 +20104,16 @@
           <root-alter>-1</root-alter>
         </root>
         <kind text="5">power</kind>
+        <bass>
+          <bass-step>D</bass-step>
+          <bass-alter>-1</bass-alter>
+        </bass>
       </harmony>
-      <note dynamics="111.11">
+      <note dynamics="111.11" color="#A84813">
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>2</octave>
+          <octave>3</octave>
         </pitch>
         <duration>48</duration>
         <voice>1</voice>
@@ -19820,32 +20122,14 @@
         <notations>
           <technical>
             <string>6</string>
-            <fret>1</fret>
+            <fret color="#A84813">8</fret>
           </technical>
           <articulations>
             <accent />
           </articulations>
         </notations>
       </note>
-      <note dynamics="111.11">
-        <chord />
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>48</duration>
-        <voice>1</voice>
-        <type>half</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>5</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="111.11">
+      <note dynamics="111.11" color="#A84813">
         <chord />
         <pitch>
           <step>G</step>
@@ -19858,30 +20142,30 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
+            <string>5</string>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="88.89" color="#A84813">
+      <note dynamics="111.11" color="#A84813">
+        <chord />
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>2</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>48</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>half</type>
         <stem>down</stem>
         <notations>
           <technical>
-            <string>6</string>
-            <fret color="#A84813">1</fret>
+            <string>4</string>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
       </note>
       <note dynamics="88.89" color="#A84813">
-        <chord />
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -19893,8 +20177,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret color="#A84813">3</fret>
+            <string>6</string>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
@@ -19911,16 +20195,17 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>4</string>
-            <fret color="#A84813">3</fret>
+            <string>5</string>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="97.78" color="#A84813">
+      <note dynamics="88.89" color="#A84813">
+        <chord />
         <pitch>
-          <step>G</step>
+          <step>D</step>
           <alter>-1</alter>
-          <octave>2</octave>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <voice>1</voice>
@@ -19928,13 +20213,12 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>6</string>
-            <fret color="#A84813">1</fret>
+            <string>4</string>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
       </note>
       <note dynamics="97.78" color="#A84813">
-        <chord />
         <pitch>
           <step>D</step>
           <alter>-1</alter>
@@ -19946,8 +20230,8 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret color="#A84813">3</fret>
+            <string>6</string>
+            <fret color="#A84813">8</fret>
           </technical>
         </notations>
       </note>
@@ -19964,8 +20248,26 @@
         <stem>down</stem>
         <notations>
           <technical>
+            <string>5</string>
+            <fret color="#A84813">8</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="97.78" color="#A84813">
+        <chord />
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
             <string>4</string>
-            <fret color="#A84813">3</fret>
+            <fret color="#A84813">10</fret>
           </technical>
         </notations>
       </note>
@@ -19976,25 +20278,11 @@
           <root-step>F</root-step>
         </root>
         <kind text="5">power</kind>
+        <bass>
+          <bass-step>C</bass-step>
+        </bass>
       </harmony>
-      <note dynamics="105.56">
-        <pitch>
-          <step>F</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>48</duration>
-        <voice>1</voice>
-        <type>half</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>6</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="105.56">
-        <chord />
+      <note dynamics="105.56" color="#A84813">
         <pitch>
           <step>C</step>
           <octave>3</octave>
@@ -20005,12 +20293,12 @@
         <stem>down</stem>
         <notations>
           <technical>
-            <string>5</string>
-            <fret>2</fret>
+            <string>6</string>
+            <fret color="#A84813">7</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="105.56">
+      <note dynamics="105.56" color="#A84813">
         <chord />
         <pitch>
           <step>F</step>
@@ -20022,8 +20310,25 @@
         <stem>down</stem>
         <notations>
           <technical>
+            <string>5</string>
+            <fret color="#A84813">7</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="105.56" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
             <string>4</string>
-            <fret>2</fret>
+            <fret color="#A84813">9</fret>
           </technical>
         </notations>
       </note>
@@ -26550,14 +26855,17 @@
           <step>C</step>
           <octave>3</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>5</string>
             <fret>2</fret>
+            <down-bow />
           </technical>
           <articulations>
             <accent />
@@ -26570,11 +26878,13 @@
           <step>G</step>
           <octave>3</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>4</string>
             <fret>4</fret>
@@ -26588,9 +26898,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>24</duration>
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -26606,14 +26916,92 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>48</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>2</string>
             <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="108.89">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>5</string>
+            <fret>2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="108.89">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="108.89">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="72.22" color="#A84813">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">2</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -26622,15 +27010,15 @@
           <step>C</step>
           <octave>3</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -26640,12 +27028,13 @@
           <step>G</step>
           <octave>3</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>4</string>
             <fret color="#A84813">4</fret>
@@ -26659,12 +27048,13 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>3</string>
             <fret color="#A84813">2</fret>
@@ -26678,15 +27068,93 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>36</duration>
+        <duration>24</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
-        <dot />
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>2</string>
             <fret color="#A84813">3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="91.11" color="#A84813">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="91.11" color="#A84813">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="91.11" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="84.44" color="#A84813">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">2</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -26711,11 +27179,13 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
         <notations>
           <tied type="start" />
           <technical>
             <string>5</string>
             <fret>2</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -26727,12 +27197,10 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>4</string>
             <fret>0</fret>
@@ -26747,12 +27215,10 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>3</string>
             <fret>2</fret>
@@ -26781,6 +27247,17 @@
       </note>
     </measure>
     <measure number="48" implicit="no">
+      <harmony print-frame="no">
+        <root>
+          <root-step>C</root-step>
+        </root>
+        <kind text="m7">minor-seventh</kind>
+        <degree print-object="no">
+          <degree-value>5</degree-value>
+          <degree-alter>0</degree-alter>
+          <degree-type>subtract</degree-type>
+        </degree>
+      </harmony>
       <note dynamics="106.67">
         <pitch>
           <step>C</step>
@@ -26805,46 +27282,6 @@
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="106.67">
-        <chord />
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note dynamics="106.67">
-        <chord />
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
@@ -26860,17 +27297,43 @@
           </technical>
         </notations>
       </note>
-      <harmony print-frame="no">
-        <root>
-          <root-step>C</root-step>
-        </root>
-        <kind text="m7">minor-seventh</kind>
-        <degree print-object="no">
-          <degree-value>5</degree-value>
-          <degree-alter>0</degree-alter>
-          <degree-type>subtract</degree-type>
-        </degree>
-      </harmony>
+      <note dynamics="78.89" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">0</fret>
+            <other-technical>D?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="78.89" color="#A84813">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">2</fret>
+          </technical>
+        </notations>
+      </note>
       <note dynamics="88.89" color="#A84813">
         <pitch>
           <step>C</step>
@@ -26887,6 +27350,7 @@
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
+            <other-technical>U?</other-technical>
           </technical>
         </notations>
       </note>
@@ -26898,12 +27362,10 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>4</string>
             <fret color="#A84813">0</fret>
@@ -26918,12 +27380,10 @@
           <octave>3</octave>
         </pitch>
         <duration>12</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>3</string>
             <fret color="#A84813">2</fret>
@@ -26938,12 +27398,10 @@
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
-        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
         <notations>
-          <tied type="start" />
           <technical>
             <string>2</string>
             <fret color="#A84813">3</fret>
@@ -26968,7 +27426,7 @@
           </technical>
         </notations>
       </note>
-      <note dynamics="88.89" color="#A84813">
+      <note dynamics="83.33" color="#A84813">
         <chord />
         <pitch>
           <step>E</step>
@@ -26976,19 +27434,18 @@
           <octave>3</octave>
         </pitch>
         <duration>24</duration>
-        <tie type="stop" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="stop" />
           <technical>
             <string>4</string>
             <fret color="#A84813">0</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
-      <note dynamics="88.89" color="#A84813">
+      <note dynamics="83.33" color="#A84813">
         <chord />
         <pitch>
           <step>B</step>
@@ -26996,19 +27453,17 @@
           <octave>3</octave>
         </pitch>
         <duration>24</duration>
-        <tie type="stop" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="stop" />
           <technical>
             <string>3</string>
             <fret color="#A84813">2</fret>
           </technical>
         </notations>
       </note>
-      <note dynamics="88.89" color="#A84813">
+      <note dynamics="83.33" color="#A84813">
         <chord />
         <pitch>
           <step>E</step>
@@ -27016,12 +27471,10 @@
           <octave>4</octave>
         </pitch>
         <duration>24</duration>
-        <tie type="stop" />
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
         <notations>
-          <tied type="stop" />
           <technical>
             <string>2</string>
             <fret color="#A84813">3</fret>
@@ -27033,14 +27486,18 @@
           <step>C</step>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
+        <beam number="1">begin</beam>
         <notations>
+          <tied type="start" />
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -27051,9 +27508,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -27069,9 +27526,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -27087,14 +27544,92 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>24</duration>
+        <duration>12</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem>down</stem>
         <notations>
+          <tied type="start" />
           <technical>
             <string>2</string>
             <fret color="#A84813">3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="91.11" color="#A84813">
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>5</string>
+            <fret color="#A84813">2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="91.11" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <tied type="stop" />
+          <technical>
+            <string>2</string>
+            <fret color="#A84813">3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="76.67" color="#A84813">
+        <chord />
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret color="#A84813">0</fret>
+            <other-technical>U?</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note dynamics="76.67" color="#A84813">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret color="#A84813">2</fret>
           </technical>
         </notations>
       </note>
@@ -27123,6 +27658,7 @@
           <technical>
             <string>5</string>
             <fret>0</fret>
+            <other-technical>D?</other-technical>
           </technical>
         </notations>
       </note>
@@ -33252,7 +33788,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -33324,7 +33860,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -33396,7 +33932,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -33479,7 +34015,7 @@
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
           <articulations>
             <accent />
@@ -33551,7 +34087,7 @@
           <technical>
             <string>5</string>
             <fret color="#A84813">2</fret>
-            <other-technical>D</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -34933,7 +35469,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35022,7 +35558,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35255,7 +35791,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35309,7 +35845,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35397,7 +35933,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35485,7 +36021,7 @@
           <technical>
             <string>6</string>
             <fret color="#A84813">3</fret>
-            <other-technical>D?</other-technical>
+            <down-bow />
           </technical>
         </notations>
       </note>
@@ -35587,6 +36123,7 @@
           <technical>
             <string>6</string>
             <fret>3</fret>
+            <other-technical>D?</other-technical>
           </technical>
           <articulations>
             <accent />
@@ -37928,8 +38465,8 @@
         <beam number="1">end</beam>
         <notations>
           <technical>
-            <string>3</string>
-            <fret color="#A84813">5</fret>
+            <string>2</string>
+            <fret color="#A84813">0</fret>
           </technical>
         </notations>
       </note>
@@ -39462,6 +39999,7 @@
         <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
+          <slide type="start" number="3" line-type="solid" />
           <technical>
             <string>3</string>
             <fret color="#A84813">9</fret>
@@ -39480,6 +40018,8 @@
         <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
+          <slide type="stop" number="3" line-type="solid" />
+          <slide type="start" number="3" line-type="solid" />
           <technical>
             <string>3</string>
             <fret color="#A84813">5</fret>
@@ -39498,6 +40038,7 @@
         <type>quarter</type>
         <stem>down</stem>
         <notations>
+          <slide type="stop" number="3" line-type="solid" />
           <technical>
             <string>3</string>
             <fret>4</fret>
@@ -43670,7 +44211,7 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <note dynamics="126.67" color="#A84813">
+      <note dynamics="126.67">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -43682,7 +44223,7 @@
         <notations>
           <technical>
             <string>1</string>
-            <fret color="#A84813">8</fret>
+            <fret>8</fret>
           </technical>
         </notations>
       </note>
@@ -43759,25 +44300,10 @@
       </note>
       <note>
         <rest />
-        <duration>12</duration>
+        <duration>18</duration>
         <voice>1</voice>
         <type>eighth</type>
-      </note>
-      <note dynamics="123.33" color="#A84813">
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>6</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <stem>down</stem>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret color="#A84813">11</fret>
-          </technical>
-        </notations>
+        <dot />
       </note>
       <note>
         <rest />
@@ -50711,14 +51237,15 @@
       </note>
       <note dynamics="110.0" color="#A84813">
         <unpitched>
-          <display-step>D</display-step>
+          <display-step>F</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>12</duration>
-        <instrument id="P4-I48" />
+        <instrument id="P4-I52" />
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
+        <notehead>x</notehead>
         <beam number="1">begin</beam>
       </note>
       <note dynamics="108.89">
@@ -51849,11 +52376,18 @@
       </note>
     </measure>
     <measure number="40" implicit="no">
-      <note>
-        <rest />
+      <note dynamics="86.67">
+        <unpitched>
+          <display-step>A</display-step>
+          <display-octave>5</display-octave>
+        </unpitched>
         <duration>12</duration>
+        <instrument id="P4-I50" />
         <voice>1</voice>
         <type>eighth</type>
+        <stem>up</stem>
+        <notehead>x</notehead>
+        <beam number="1">begin</beam>
       </note>
       <note dynamics="120.0">
         <unpitched>
@@ -51865,6 +52399,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
+        <beam number="1">end</beam>
       </note>
       <note dynamics="105.56">
         <unpitched>
