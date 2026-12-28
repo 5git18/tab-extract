@@ -1,5 +1,32 @@
 # LIVE in KOREA intro · 立体声分轨与四声部排练谱
 
+## 两拍弱起与第 1–48 小节
+
+**[下载排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-48.zip)**　[48 页合订谱](opening-48/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-48/score.musicxml)　[下载离线跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-48/practice.html)　[读谱和核听说明](opening-48/README.md)
+
+这版按 [Issue #1 的前 48 小节要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146776081) 和 [全段复核补充](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146792910) 重听了新版立体声分轨，对照原混音、吉他左右相消和现场画面，补齐第 41–48 小节。前 48 小节请先用这版，后文保留早期全曲资料。
+
+从原音 **00:09.761** 开始听。第 0 小节从第 3 拍弱起，约 **00:09.850** 入拍。第 1 小节始于 00:10.525，第 48 小节始于 01:14.256，在下一强拍 **01:15.606** 前止。4/4，排练参考 ♩ = 178。现场拍点随演奏微调，平均约 177 BPM。194 拍共 776 个十六分格，延音不另计拨弦。
+
+| 打印版 | 合订谱页码 | 先看这里 |
+| --- | --- | --- |
+| [四声部合奏](opening-48/ensemble.pdf) | 1–12 | A3 横向。第 8 页对第 31–32 小节，第 11–12 页是新增段。 |
+| [主音吉他 TAB](opening-48/lead.pdf) | 13–18 | 第 25–30 小节的延音、第 31 小节复扫和第 32 小节持推。 |
+| [节奏吉他 TAB](opening-48/rhythm.pdf) | 19–24 | 对照第 9–16、17–24 小节的换形，末段分开重扫与擦弦。 |
+| [电贝斯 TAB](opening-48/bass.pdf) | 25–30 | 第 27 小节收音，第 47 小节 2& 上滑，3&、3a 相邻两格起音。 |
+| [架子鼓五线谱](opening-48/drums.pdf) | 31–36 | 手脚分声部。第 48 小节从 1a 军鼓接入，末两拍分开底鼓和低通鼓。 |
+| [核听附页与索引](opening-48/score.pdf#page=48) | 37–48 | 第 45 页对照音头与推弦，第 46 页对照两轮，第 47 页看新增段镜头。 |
+
+**排练时先听三处**
+
+- **第 17、19、21 小节**　主音高声部从 Bb4 起，再落 Ab4。2& 附近的 Bb 成分偏左，和右侧主音分开记。第 9–16 小节与第 17–24 小节的节奏吉他换形相近，回程力度和句尾有别。
+- **第 25–32 小节**　第 25、27、29 小节末音依次为 C5、Bb5、C5，都延过小节线。第 31 小节第 3 拍附近，试在同一次上推中按十六分复扫，4& 后跨线持推。到第 32 小节第 3 拍前松开。远景看不清拨片，扫弦次数、第二根弦是否同推和推幅仍待核。
+- **第 33–48 小节**　第 33、34 与第 41、42 小节最像。第 37–40 小节可听到八度移位，第 45–48 小节以高把双音为主。上方 G5 可省。第 47 小节贝斯约 73.757、73.850 秒的两下先按 F2、G2 试弹，4& 的 Bb2 延入第 48 小节。
+
+**跟原片练**　解压 ZIP，打开 `practice.html`。多选或拖入本地原视频与下方 FLAC，可保持同一拍切换分轨，视频会静音跟随。点“对照”可切到另一轮同一格，手机上点“专注”可收起导航。默认保持原电平，+3 / +6 dB 只用于试听。媒体文件单独存放，未重复打包。
+
+**查一个音**　用 [小节索引](opening-48/bars.csv) 查时间和谱页，再看 [逐音记录](opening-48/attacks.csv)、[十六分格](opening-48/grid.csv) 和 [前 40 小节改动](opening-48/changes.csv)。逐格依据见 [四声部复核表](opening-48/audit.csv) 与 [频谱对照](opening-48/observations.csv)，手法见 [推弦](opening-48/bends.csv)、[镜头与动作](opening-48/motion.csv)、[手腕跟踪](opening-48/wrist.csv)、[乐句对照](opening-48/compare.csv)。橙色或问号表示候选。转写仍有串音、遮挡和同音异弦带来的不确定性。
+
 ## 全程立体声分轨
 
 **[先听四轨合奏 FLAC](https://github.com/5git18/tab-extract/raw/main/stereo/05-band-mix.flac)**　[下载离线处理网页 ZIP](https://github.com/5git18/tab-extract/raw/main/stereo-studio.zip)　[参数、原轨选择和核听记录](stereo/README.md)
@@ -10,9 +37,10 @@
 
 需要 WAV 或想自己调参数时，解压网页包，双击 `studio.html`。在“分离出来的文件”里多选 WAV，再选原混音 `intro.wav` 作对照。点击“开始处理”，可单听、循环对比或一次导出全部 WAV。音频只在本机计算。两把吉他的重叠音、现场残响和少量人声仍可能串入。
 
-**音频已覆盖全程。下方按十六分音符复核的排练谱目前到第 40 小节。**
+<details>
+<summary>历史排练稿 · 前 40、16、8.5、4.5 小节</summary>
 
-## 前 40 小节与两拍弱起 · 四声部排练稿
+## 归档 · 前 40 小节与两拍弱起 · 四声部排练稿
 
 **[下载排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-40.zip)**　[40 页合订谱 PDF](opening-40/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-40/score.musicxml)　[下载离线跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-40/practice.html)
 
@@ -62,7 +90,7 @@
 
 音频核查同时比较原混音、分离吉他、去除鼓与贝斯后的残余信号和两侧差分。逐格表列出吉他 R−0.70L、L−0.68R 的电平。细查上行时另用 0.68 的对侧抵消，并按左右声像和鼓、贝斯能量衰减串音。第 9–16 和 17–24 小节按现场拍点配对后，左侧平均相似度约 0.32，错开半拍约 0.20–0.24。这个结果仅支持主要节奏型相近，回扫强弱、音区和局部换形还要分别听。
 
-原始音视频与分轨见 [项目素材](https://github.com/5git18/tab-extract/tree/main/LIVE%20in%20KOREA%20intro)。如需指出差异，可在 [Issue #1](https://github.com/5git18/tab-extract/issues/1) 附小节、拍位、声部和原音时间。前 40 小节以本版为准，下面保留阶段稿及早期全曲资料。
+原始音视频与分轨见 [项目素材](https://github.com/5git18/tab-extract/tree/main/LIVE%20in%20KOREA%20intro)。如需指出差异，可在 [Issue #1](https://github.com/5git18/tab-extract/issues/1) 附小节、拍位、声部和原音时间。本节保留第 40 小节版，后续修订见本页开头的第 48 小节版。
 
 ## 归档 · 前 16 小节与两拍弱起 · 178 BPM · 4/4
 
@@ -163,6 +191,8 @@
 - **弦乐**　用原混音核对吉他分轨的 `R − 0.70L` 与 `L − 0.68R`。主音前两组分别能看到五次下摆，但回摆、制音和左右串音会影响起音判断。两把吉他的 TAB 从第一品变调夹后算起。主音四弦 4 品的 G3 是候选，另一种读法为沿用 2 品 F3。贝斯暂用 Drop Db，第二次拨弦与底鼓重合，仍需复听。
 - **鼓组**　闭镲正拍稍重，反拍轻打。闭镲起音后 56 毫秒内，原混音中置 11.8–18.3 kHz 频带的正拍、反拍电平中位数分别约为 −49.6 和 −59.6 dBFS。此差异用于安排排练力度，不能直接换算为鼓棒力度。
 - **两张表**　`grid.csv` 左侧按固定原音窗列帧号、起音和各轨均方根电平，右侧按同序号的校正谱格列演奏内容。两列时间起点不同，可在 `attacks.csv` 按固定窗号与谱格交叉查询。共 66 条记录，和弦同扫合为一条，同刻不同鼓件分开记录。时间为近似值，橙色及问号保留待核判断。
+
+</details>
 
 ## v0.5 全曲排练资料
 
