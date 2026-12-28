@@ -1,10 +1,58 @@
 # LIVE in KOREA intro · 立体声分轨与四声部排练谱
 
-## 两拍弱起与第 1–48 小节
+## 两拍弱起与第 1–52 小节
+
+**[下载单文件跟谱页 · HTML](https://github.com/5git18/tab-extract/raw/main/opening-52/practice.html)**　[下载排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-52.zip)　[57 页合订谱](opening-52/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-52/score.musicxml)　[读谱与核听说明](opening-52/README.md)
+
+按 [Issue #1 的逐帧反馈](https://github.com/5git18/tab-extract/issues/1#issuecomment-8153415578) 和 [单页查看建议](https://github.com/5git18/tab-extract/issues/1#issuecomment-8154322638)，把谱、现场画面、拨弦速率和四位乐手的逐帧记录合在了一个网页里。前 52 小节请先用这版，早期版本保留在下方。
+
+**最快的查看方法**　把 `practice.html` 保存到本机，用浏览器打开。只需要这个文件，内置 2,127 帧预览、6 份 PDF、MusicXML 和 18 张 CSV。想同步听原声，点「添加原片或分轨」选 [原视频](LIVE%20in%20KOREA%20intro/原视频及音频/intro.mp4) 或下面的立体声分轨。网页离线工作，原音不随网页重复打包。
+
+1. 点「20–24 · 节奏」或「25–27 · 主音」。选中任一拨，读原音时刻、弦品、到下一拨的间隔和判断依据。
+2. 点「逐帧看动作」，用左右方向键前后移动。重点段可开「放大右手」，红光下可开「提亮灰度」。切换乐手会停在同一帧。
+3. 「合奏跟谱」里每格一个十六分，点格定位。可以循环一小节或选一段，切换左右声道与分轨。橙色或问号表示有待核对的音、指法、鼓件或动作。
+
+### 这次听到了什么
+
+- **第 20–24 小节的节奏吉他以八分为主。** F1088 至 F1271 有 19 个可数的手腕低点，18 次完整往返约 6.106 秒，平均每秒 2.95 次。若下扫和回程都碰弦，约每秒 5.90 下。现场每个八分位置平均 169.55 毫秒，和这个速度吻合。40 个位置里有 16 处起音、23 处轻触候选、1 处闷扫候选。
+- **第 9–48 小节可以保持八分摆动，发音有留白。** 320 个位置中，87 处起音、148 处轻触候选、16 处闷扫、69 处续音。第 25–32 小节的闷扫和跨拍最明显。可对照[节奏吉他八分位置表](opening-52/rhythm-eighths.csv)与[分段速率表](opening-52/rates.csv)。
+- **第 25–27 小节的主音写成 7、8、7 处拨弦，合计含 10 处候选。** 第 26 小节在 1、2、3、4& 增列同音轻触候选，反拍有下拨的迹象。第 25 小节 2& 与第 27 小节 1& 分别保留 Eb5、C5。F1385 起镜头转向贝斯，主音后四个八分位置按音频判断。见[两段逐拨对照](opening-52/picking.csv)。
+- **第 49–52 小节以长音和收音为主。** 第 50 小节的四下通鼓接近八分三连音，按最近十六分写，实测时点另存。第 52 小节贝斯两条低频线随滑奏一同上行，试配二、三弦从 3 品滑至 16 品。镲声渐强不指定击打次数。
+
+原音从 **00:09.761** 开始核听，约 **00:09.850** 进入第 0 小节的第 3 拍。第 1 小节从 00:10.525 起，第 49 小节从 01:15.606 起，到下一强拍 **01:20.763** 前止。4/4，参考 ♩ = 178。现场拍点平均约 177.7 BPM，共 210 拍、840 个十六分格。
+
+### 打印谱与逐帧记录
+
+| 声部 | 合订谱页码 | 逐帧 CSV | 出镜记录 |
+| --- | --- | --- | ---: |
+| [合奏谱 · A3 横向](opening-52/ensemble.pdf) | 1–13 | [原片可见性总表](opening-52/visibility.csv) | 2,127 帧 |
+| [主音吉他 · A4](opening-52/lead.pdf) | 14–20 | [主音逐帧](opening-52/frames-lead.csv) | 1,179 |
+| [节奏吉他 · A4](opening-52/rhythm.pdf) | 21–27 | [节奏逐帧](opening-52/frames-rhythm.csv) | 939 |
+| [电贝斯 · A4](opening-52/bass.pdf) | 28–34 | [贝斯逐帧](opening-52/frames-bass.csv) | 1,168 |
+| [架子鼓 · A4](opening-52/drums.pdf) | 35–41 | [鼓手逐帧](opening-52/frames-drums.csv) | 935 |
+
+合订谱第 42–52 页保留推弦和乐句对照，第 **53–56 页**集中看两段右手、40 小节八分位置图和尾段鼓花。第 57 页是可点击目录。分表共 4,221 条，同帧有多人时分别列出，未入镜的乐手不填。画面可见的动作、宽泛品区和按声音试配的弦品分栏。鼓手表分开记录手击与底鼓，脚部被挡时只作听辨。
+
+[小节索引](opening-52/bars.csv) · [逐格谱](opening-52/grid.csv) · [逐音与鼓件](opening-52/attacks.csv) · [动作区间](opening-52/motion.csv) · [手腕位移](opening-52/wrist.csv) · [推弦取样](opening-52/bends.csv) · [分轨频谱](opening-52/observations.csv) · [逐声部复核](opening-52/audit.csv) · [乐句相似度](opening-52/compare.csv) · [对前 48 小节版的修订](opening-52/changes.csv)
+
+## 全程立体声分轨
+
+**[先听四轨合奏 FLAC](https://github.com/5git18/tab-extract/raw/main/stereo/05-band-mix.flac)**　[下载离线处理网页 ZIP](https://github.com/5git18/tab-extract/raw/main/stereo-studio.zip)　[参数、原轨选择和核听记录](stereo/README.md)
+
+[主音吉他](https://github.com/5git18/tab-extract/raw/main/stereo/01-lead-guitar.flac)　·　[节奏吉他](https://github.com/5git18/tab-extract/raw/main/stereo/02-rhythm-guitar.flac)　·　[鼓组](https://github.com/5git18/tab-extract/raw/main/stereo/03-drums.flac)　·　[贝斯](https://github.com/5git18/tab-extract/raw/main/stereo/04-bass.flac)
+
+按 [Issue #1 的分轨要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8144423344) 处理完整录音。五个文件都是 **48 kHz、24 位、双声道，全长 01:57.291**。在音频工作站里把前四轨从零对齐，各轨增益保持 0 dB、立体声平衡居中，叠加即为第五条合奏。请将合奏单独放作对照，避免重复播放。
+
+需要 WAV 或想自己调参数时，解压网页包，双击 `studio.html`。在“分离出来的文件”里多选 WAV，再选原混音 `intro.wav` 作对照。点击“开始处理”，可单听、循环对比或一次导出全部 WAV。音频只在本机计算。两把吉他的重叠音、现场残响和少量人声仍可能串入。
+
+<details>
+<summary>历史排练稿 · 前 48、40、16、8.5、4.5 小节</summary>
+
+## 归档 · 两拍弱起与第 1–48 小节
 
 **[下载排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-48.zip)**　[48 页合订谱](opening-48/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-48/score.musicxml)　[下载离线跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-48/practice.html)　[读谱和核听说明](opening-48/README.md)
 
-这版按 [Issue #1 的前 48 小节要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146776081) 和 [全段复核补充](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146792910) 重听了新版立体声分轨，对照原混音、吉他左右相消和现场画面，补齐第 41–48 小节。前 48 小节请先用这版，后文保留早期全曲资料。
+这版按 [Issue #1 的前 48 小节要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146776081) 和 [全段复核补充](https://github.com/5git18/tab-extract/issues/1#issuecomment-8146792910) 重听了新版立体声分轨，对照原混音、吉他左右相消和现场画面，补齐第 41–48 小节。这是前 48 小节的历史稿，最新修订在本页开头。
 
 从原音 **00:09.761** 开始听。第 0 小节从第 3 拍弱起，约 **00:09.850** 入拍。第 1 小节始于 00:10.525，第 48 小节始于 01:14.256，在下一强拍 **01:15.606** 前止。4/4，排练参考 ♩ = 178。现场拍点随演奏微调，平均约 177 BPM。194 拍共 776 个十六分格，延音不另计拨弦。
 
@@ -26,19 +74,6 @@
 **跟原片练**　解压 ZIP，打开 `practice.html`。多选或拖入本地原视频与下方 FLAC，可保持同一拍切换分轨，视频会静音跟随。点“对照”可切到另一轮同一格，手机上点“专注”可收起导航。默认保持原电平，+3 / +6 dB 只用于试听。媒体文件单独存放，未重复打包。
 
 **查一个音**　用 [小节索引](opening-48/bars.csv) 查时间和谱页，再看 [逐音记录](opening-48/attacks.csv)、[十六分格](opening-48/grid.csv) 和 [前 40 小节改动](opening-48/changes.csv)。逐格依据见 [四声部复核表](opening-48/audit.csv) 与 [频谱对照](opening-48/observations.csv)，手法见 [推弦](opening-48/bends.csv)、[镜头与动作](opening-48/motion.csv)、[手腕跟踪](opening-48/wrist.csv)、[乐句对照](opening-48/compare.csv)。橙色或问号表示候选。转写仍有串音、遮挡和同音异弦带来的不确定性。
-
-## 全程立体声分轨
-
-**[先听四轨合奏 FLAC](https://github.com/5git18/tab-extract/raw/main/stereo/05-band-mix.flac)**　[下载离线处理网页 ZIP](https://github.com/5git18/tab-extract/raw/main/stereo-studio.zip)　[参数、原轨选择和核听记录](stereo/README.md)
-
-[主音吉他](https://github.com/5git18/tab-extract/raw/main/stereo/01-lead-guitar.flac)　·　[节奏吉他](https://github.com/5git18/tab-extract/raw/main/stereo/02-rhythm-guitar.flac)　·　[鼓组](https://github.com/5git18/tab-extract/raw/main/stereo/03-drums.flac)　·　[贝斯](https://github.com/5git18/tab-extract/raw/main/stereo/04-bass.flac)
-
-按 [Issue #1 的分轨要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8144423344) 处理完整录音。五个文件都是 **48 kHz、24 位、双声道，全长 01:57.291**。在音频工作站里把前四轨从零对齐，各轨增益保持 0 dB、立体声平衡居中，叠加即为第五条合奏。请将合奏单独放作对照，避免重复播放。
-
-需要 WAV 或想自己调参数时，解压网页包，双击 `studio.html`。在“分离出来的文件”里多选 WAV，再选原混音 `intro.wav` 作对照。点击“开始处理”，可单听、循环对比或一次导出全部 WAV。音频只在本机计算。两把吉他的重叠音、现场残响和少量人声仍可能串入。
-
-<details>
-<summary>历史排练稿 · 前 40、16、8.5、4.5 小节</summary>
 
 ## 归档 · 前 40 小节与两拍弱起 · 四声部排练稿
 
@@ -90,7 +125,7 @@
 
 音频核查同时比较原混音、分离吉他、去除鼓与贝斯后的残余信号和两侧差分。逐格表列出吉他 R−0.70L、L−0.68R 的电平。细查上行时另用 0.68 的对侧抵消，并按左右声像和鼓、贝斯能量衰减串音。第 9–16 和 17–24 小节按现场拍点配对后，左侧平均相似度约 0.32，错开半拍约 0.20–0.24。这个结果仅支持主要节奏型相近，回扫强弱、音区和局部换形还要分别听。
 
-原始音视频与分轨见 [项目素材](https://github.com/5git18/tab-extract/tree/main/LIVE%20in%20KOREA%20intro)。如需指出差异，可在 [Issue #1](https://github.com/5git18/tab-extract/issues/1) 附小节、拍位、声部和原音时间。本节保留第 40 小节版，后续修订见本页开头的第 48 小节版。
+原始音视频与分轨见 [项目素材](https://github.com/5git18/tab-extract/tree/main/LIVE%20in%20KOREA%20intro)。如需指出差异，可在 [Issue #1](https://github.com/5git18/tab-extract/issues/1) 附小节、拍位、声部和原音时间。本节保留第 40 小节版，后续修订见本页开头的第 52 小节版。
 
 ## 归档 · 前 16 小节与两拍弱起 · 178 BPM · 4/4
 
