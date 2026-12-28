@@ -1,0 +1,229 @@
+{
+  "frames": 5629952,
+  "rate": 48000,
+  "channels": 2,
+  "pcmBits": 24,
+  "sumMaxError24": 0,
+  "tracks": {
+    "01-lead-guitar": {
+      "rmsL": -32.54,
+      "rmsR": -22.86,
+      "samplePeak": -7.81,
+      "oversample4xPeak": -7.8,
+      "correlation": 0.7655,
+      "wavSHA256": "c5ab89f46faf4045ac351fb3c0b778ef6f8dd30752490b4d09c7fb8ee0c0f83f",
+      "flacSHA256": "7f32c0ac9d0ae13d3566b706978ab8b142bbec19cbe0df0b309653e4187683cf"
+    },
+    "02-rhythm-guitar": {
+      "rmsL": -25.67,
+      "rmsR": -35.29,
+      "samplePeak": -10.08,
+      "oversample4xPeak": -10.08,
+      "correlation": 0.7646,
+      "wavSHA256": "c5341f8832decaeec5cda2849f13b22c9e0fde05f862b4d7984b9fcc162c3123",
+      "flacSHA256": "667516e1603b0df155d9f5108c73a1259d288972c13fdd177aaf3e3c07638431"
+    },
+    "03-drums": {
+      "rmsL": -23.56,
+      "rmsR": -23.38,
+      "samplePeak": -7.2,
+      "oversample4xPeak": -7.2,
+      "correlation": 0.9501,
+      "wavSHA256": "b86ad474ee342435f5bcd9b7edb5836915aae58ba28b4c24e1a1bc7cc46c334d",
+      "flacSHA256": "27454737eb22bc6138c1cec11cc49238679f93d858ddc24fe318952d53fef585"
+    },
+    "04-bass": {
+      "rmsL": -25.26,
+      "rmsR": -25.75,
+      "samplePeak": -12.08,
+      "oversample4xPeak": -12.08,
+      "correlation": 0.9793,
+      "wavSHA256": "5b4f549ab2807f97dac7d2e23610478fe95ab2e7c9d5c477d32468bb5a8a667c",
+      "flacSHA256": "3fdb0bdacaa152a1781cd7574aaace455306e49cc69f3cca8c1079c9488dc42b"
+    },
+    "05-band-mix": {
+      "rmsL": -18.69,
+      "rmsR": -18.11,
+      "samplePeak": -3.74,
+      "oversample4xPeak": -3.74,
+      "correlation": 0.7939,
+      "wavSHA256": "145d56dcdbe68044a618181e93cbcdadbfc22fd4f569f3e4fac0483345cfb498",
+      "flacSHA256": "643e591f4b8f732faa5f79ac0e05750cd485bed9244a8eb2f47e69ecfad60838"
+    }
+  },
+  "render": {
+    "n": 5629952,
+    "rate": 48000,
+    "project": true,
+    "options": {
+      "cancel": 78,
+      "voice": 86,
+      "rescue": 95,
+      "intro": 93,
+      "spots": 85
+    },
+    "gain": 1,
+    "records": {
+      "lead": {
+        "left": -32.54223839979634,
+        "right": -22.857628285680608,
+        "peak": -7.812473980184617,
+        "corr": 0.7654777161419898
+      },
+      "rhythm": {
+        "left": -25.66887933397158,
+        "right": -35.28773585879807,
+        "peak": -10.07595546304698,
+        "corr": 0.7646176194002283
+      },
+      "drums": {
+        "left": -23.55644171635932,
+        "right": -23.38394665788641,
+        "peak": -7.204606449586785,
+        "corr": 0.9501009539375089
+      },
+      "bass": {
+        "left": -25.257501879598934,
+        "right": -25.74511483514027,
+        "peak": -12.077690680733664,
+        "corr": 0.979348131431866
+      },
+      "band": {
+        "left": -18.691714754176246,
+        "right": -18.110312685507715,
+        "peak": -3.7389344175858126,
+        "corr": 0.7938855147764324
+      }
+    },
+    "verified": [
+      "guitar",
+      "drums",
+      "bass",
+      "voice",
+      "other",
+      "brass",
+      "mix"
+    ],
+    "voiceCue": true,
+    "pickup": true,
+    "opening": true,
+    "timedSpots": true,
+    "frameSize": 4096,
+    "hop": 1024
+  },
+  "voiceReference": {
+    "voiceDominant_bins": 91793,
+    "vsOriginal_dB": -22.927,
+    "vsThree_dB": -8.304
+  },
+  "selectedRegions": [
+    {
+      "start": 1.96,
+      "stop": 9.7,
+      "rms_dBFS": {
+        "original": -19.34,
+        "init3": -26.55,
+        "initB": -40.35,
+        "initD": -34.13,
+        "initG": -28.02,
+        "voice": -25.02,
+        "lead": -25.82,
+        "rhythm": -27.25,
+        "drums": -34.15,
+        "bass": -40.35,
+        "band": -22.77,
+        "guitars": -23.32
+      }
+    },
+    {
+      "start": 13.728,
+      "stop": 15.244,
+      "rms_dBFS": {
+        "original": -32.49,
+        "init3": -40.51,
+        "initB": -51.56,
+        "initD": -43.98,
+        "initG": -47.53,
+        "voice": -34.34,
+        "lead": -51.15,
+        "rhythm": -53.55,
+        "drums": -47.82,
+        "bass": -51.57,
+        "band": -42.65,
+        "guitars": -48.44
+      }
+    },
+    {
+      "start": 15.88,
+      "stop": 17.398,
+      "rms_dBFS": {
+        "original": -17.82,
+        "init3": -17.93,
+        "initB": -26.41,
+        "initD": -22.16,
+        "initG": -24.01,
+        "voice": -58.89,
+        "lead": -26.95,
+        "rhythm": -29.76,
+        "drums": -22.16,
+        "bass": -25.44,
+        "band": -17.94,
+        "guitars": -24.36
+      }
+    },
+    {
+      "start": 87.995,
+      "stop": 95.373,
+      "rms_dBFS": {
+        "original": -18.62,
+        "init3": -19.76,
+        "initB": -48.36,
+        "initD": -22.51,
+        "initG": -23.43,
+        "voice": -31.32,
+        "lead": -28.93,
+        "rhythm": -29.79,
+        "drums": -22.52,
+        "bass": -25.22,
+        "band": -18.83,
+        "guitars": -25.84
+      }
+    },
+    {
+      "start": 108,
+      "stop": 116.7,
+      "rms_dBFS": {
+        "original": -16.0,
+        "init3": -17.01,
+        "initB": -23.24,
+        "initD": -21.76,
+        "initG": -22.77,
+        "voice": -27.24,
+        "lead": -25.01,
+        "rhythm": -29.71,
+        "drums": -21.77,
+        "bass": -23.24,
+        "band": -17.15,
+        "guitars": -23.24
+      }
+    },
+    {
+      "start": 116.729,
+      "stop": 117.29,
+      "rms_dBFS": {
+        "original": -28.88,
+        "init3": -29.28,
+        "initB": -38.69,
+        "initD": -40.6,
+        "initG": -31.14,
+        "voice": -54.26,
+        "lead": -36.28,
+        "rhythm": -38.29,
+        "drums": -40.61,
+        "bass": -38.69,
+        "band": -30.61,
+        "guitars": -33.33
+      }
+    }
+  ]
+}

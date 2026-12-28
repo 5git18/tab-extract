@@ -1,10 +1,22 @@
-# LIVE in KOREA intro · 四声部排练谱
+# LIVE in KOREA intro · 立体声分轨与四声部排练谱
+
+## 全程立体声分轨
+
+**[先听四轨合奏 FLAC](https://github.com/5git18/tab-extract/raw/main/stereo/05-band-mix.flac)**　[下载离线处理网页 ZIP](https://github.com/5git18/tab-extract/raw/main/stereo-studio.zip)　[参数、原轨选择和核听记录](stereo/README.md)
+
+[主音吉他](https://github.com/5git18/tab-extract/raw/main/stereo/01-lead-guitar.flac)　·　[节奏吉他](https://github.com/5git18/tab-extract/raw/main/stereo/02-rhythm-guitar.flac)　·　[鼓组](https://github.com/5git18/tab-extract/raw/main/stereo/03-drums.flac)　·　[贝斯](https://github.com/5git18/tab-extract/raw/main/stereo/04-bass.flac)
+
+按 [Issue #1 的分轨要求](https://github.com/5git18/tab-extract/issues/1#issuecomment-8144423344) 处理完整录音。五个文件都是 **48 kHz、24 位、双声道，全长 01:57.291**。在音频工作站里把前四轨从零对齐，各轨增益保持 0 dB、立体声平衡居中，叠加即为第五条合奏。请将合奏单独放作对照，避免重复播放。
+
+需要 WAV 或想自己调参数时，解压网页包，双击 `studio.html`。在“分离出来的文件”里多选 WAV，再选原混音 `intro.wav` 作对照。点击“开始处理”，可单听、循环对比或一次导出全部 WAV。音频只在本机计算。两把吉他的重叠音、现场残响和少量人声仍可能串入。
+
+**音频已覆盖全程。下方按十六分音符复核的排练谱目前到第 40 小节。**
 
 ## 前 40 小节与两拍弱起 · 四声部排练稿
 
 **[下载排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-40.zip)**　[40 页合订谱 PDF](opening-40/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-40/score.musicxml)　[下载离线跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-40/practice.html)
 
-按 [Issue #1 的最新反馈](https://github.com/5git18/tab-extract/issues/1#issuecomment-8123410829) 增补第 17–40 小节，并重新核对第 9–16 小节两把吉他的触弦密度和两次推弦。**练新增段，从合订谱第 5 页、原音 `00:00:32.208` 开始。** 第 0 小节为两拍弱起，第 1–40 小节各四拍，合计 162 拍。原音从 `00:00:09.761` 开始核听，约 9.850 秒入弱起。最后一格止于 `00:01:04.766`，不含第 41 小节。
+按 [Issue #1 的第 17–40 小节反馈](https://github.com/5git18/tab-extract/issues/1#issuecomment-8123410829) 增补第 17–40 小节，并重新核对第 9–16 小节两把吉他的触弦密度和两次推弦。**练新增段，从合订谱第 5 页、原音 `00:00:32.208` 开始。** 第 0 小节为两拍弱起，第 1–40 小节各四拍，合计 162 拍。原音从 `00:00:09.761` 开始核听，约 9.850 秒入弱起。最后一格止于 `00:01:04.766`，不含第 41 小节。
 
 | 可单独打开或打印 | 合订谱页码 | 第 17–40 小节 |
 | --- | --- | --- |
