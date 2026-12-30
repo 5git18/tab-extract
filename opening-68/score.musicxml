@@ -7997,7 +7997,12 @@
       </sound>
       <direction placement="above">
         <direction-type>
-          <words font-size="9" color="#A54612">F5+Bb5?</words>
+          <words font-size="9" color="#A54612">十六分交替试扫，拨向待核</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words font-size="9" color="#A54612">F5?</words>
         </direction-type>
       </direction>
       <note color="#A54612">
@@ -8005,13 +8010,36 @@
           <step>F</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>1</duration>
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>16th</type>
         <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
         <notations>
           <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
             <fret>17</fret>
             <string>2</string>
           </technical>
@@ -8024,10 +8052,10 @@
           <alter>-1</alter>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>1</duration>
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>16th</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -8041,13 +8069,16 @@
           <step>F</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>1</duration>
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>16th</type>
         <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
         <notations>
           <technical>
+            <other-technical>D?</other-technical>
             <fret>17</fret>
             <string>2</string>
           </technical>
@@ -8060,10 +8091,205 @@
           <alter>-1</alter>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>1</duration>
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>quarter</type>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
         <stem>down</stem>
         <notations>
           <technical>
@@ -8074,12 +8300,7 @@
       </note>
       <direction placement="above">
         <direction-type>
-          <words font-size="9" color="#A54612">跨线持推，复拨未定</words>
-        </direction-type>
-      </direction>
-      <direction placement="above">
-        <direction-type>
-          <words font-size="9" color="#A54612">D · Bb5→C6? 全音?</words>
+          <words font-size="9" color="#A54612">边扫边推，累计约全音</words>
         </direction-type>
       </direction>
       <note color="#A54612">
@@ -8087,15 +8308,296 @@
           <step>F</step>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>U?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <other-technical>D?</other-technical>
+            <fret>17</fret>
+            <string>2</string>
+          </technical>
+        </notations>
+      </note>
+      <note color="#A54612">
+        <chord />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <instrument id="P1-I1" />
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <notations>
+          <technical>
+            <fret>17</fret>
+            <string>1</string>
+          </technical>
+        </notations>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <words font-size="9" color="#A54612">延续推力过线，勿重推</words>
+        </direction-type>
+      </direction>
+      <note color="#A54612">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
         <tie type="start" />
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>half</type>
+        <type>16th</type>
         <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
         <notations>
           <tied type="start" />
           <technical>
+            <other-technical>U?</other-technical>
             <fret>17</fret>
             <string>2</string>
             <other-technical>主线 Bb5→C6，低线 F5→G5。跨小节。</other-technical>
@@ -8112,11 +8614,11 @@
           <alter>-1</alter>
           <octave>5</octave>
         </pitch>
-        <duration>8</duration>
+        <duration>1</duration>
         <tie type="start" />
         <instrument id="P1-I1" />
         <voice>1</voice>
-        <type>half</type>
+        <type>16th</type>
         <stem>down</stem>
         <notations>
           <tied type="start" />

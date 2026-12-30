@@ -2,18 +2,24 @@
 
 ## 两拍弱起与第 1–68 小节
 
-**[下载单文件跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-68/practice.html)**　[离线排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-68.zip)　[合订谱 PDF · 73 页](opening-68/score.pdf)　[可编辑 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-68/score.musicxml)　[使用说明与文件索引](opening-68/README.md)
+**[下载单文件跟谱页](https://github.com/5git18/tab-extract/raw/main/opening-68/practice.html)**　[离线排练包 ZIP](https://github.com/5git18/tab-extract/raw/main/opening-68.zip)　[合订谱 PDF · 76 页](opening-68/score.pdf)　[现场版 MusicXML](https://github.com/5git18/tab-extract/raw/main/opening-68/score.musicxml)　[使用说明与文件索引](opening-68/README.md)
 
 把 `practice.html` 保存到本机，用 Chrome 或 Edge 打开。一个文件就能看四声部谱、逐帧画面和拨弦对照，也能另存全部谱表。听原声时，点「添加原片或分轨」选择同一起点的 [原片](LIVE%20in%20KOREA%20intro/原视频及音频/intro.mp4) 或下方立体声分轨。网页只在本机读文件。原音与分轨需另选，不重复打包。
 
-| 想核对的地方 | 网页入口 | 合订页 | 这次的处理 |
-| --- | --- | --- | --- |
-| [25–32 小节的重复声](https://github.com/5git18/tab-extract/issues/1#issuecomment-8187114408) | 25–32 · 拨弦 | 62、66 | 旧稿 58 个起点，现留 27 个起点和 8 个候选。每个十六分位置都可以看去留理由。 |
-| [画错的主音位置](https://github.com/5git18/tab-extract/issues/1#issuecomment-8187010151) | F1538 · 改框 | 69 | F1538–1587 共 50 帧均改看鼓台右前、麦架旁的持琴人。可在同一帧对照新旧框。 |
-| [53 小节起的变速与泛音](https://github.com/5git18/tab-extract/issues/1#issuecomment-8185916182) | 53 · 泛音 | 14、15、70 | 从 80.763 秒开始，4/4，每拍四格，参考 187 BPM。第 53–58 小节先试自然泛音，具体触点为候选。 |
-| 短奏和快速交替 | 59 · 短奏、67 · 交替 | 15–17、71、72 | 59·1 至 64·2 有 22 次带音高的短音。64·3 起放开。67 小节有快速往返的近景。 |
+**已修复进度条在第 52 小节停住的问题。** 请重新下载跟谱页，确认页首显示「修订 2」。现在可拖到第 68 小节第 4 拍的最后一个十六分格，原片时钟为 01:41.270，画面为 F3030。
 
-**关于 Delay**　吉他轨和原混音都能测到弱重复，分窗后找不到稳定、唯一的延迟时间。F1281–1384 的近景中，有 9 个谱面起点能对上向下的手势，另 1 个能对上回提。画外、远景和切镜处无法逐次确认触弦。新版 35 个试奏起点不能直接当成实际拨弦总数。第 31 小节从 14 个起点减到 3 个候选，第 3 拍起跨线持推。详见 [128 格新旧对照](opening-68/echo-review.csv) 和 [分窗检测](opening-68/delay-windows.csv)。
+| 想核对的地方 | 网页入口 | 合订页 | 排练建议 |
+| --- | --- | --- | --- |
+| [31–32 小节的扫弦与推弦](https://github.com/5git18/tab-extract/issues/1#issuecomment-8191613040) | 31 · 扫弦与推弦 → 连听 30–32 小节 | 8、21、73 | 第 31 小节按十六分上下交替试扫，第 3 拍附近边扫边推。约 52.43 秒后保持推力，32·3 再换和弦。 |
+| [25–32 小节的 Delay](https://github.com/5git18/tab-extract/issues/1#issuecomment-8187114408) | 25–32 · 拨弦 → 展开 Delay 说明 | 62、66、74 | 原混和吉他轨有约 354 毫秒的弱重复，无法确认开关或参数。先关掉额外延迟听右手，再加很轻的一次重复作对照。 |
+| [57 小节起试两组速度](https://github.com/5git18/tab-extract/issues/1#issuecomment-8191846895) | 分段试速 → 57 起、64 第 3 拍 | 75 | 第 57 小节起试 178 BPM，第 64 小节过半切至 187 或 188 BPM。切回「现场拍点」即可与原片比较。 |
+| [主音位置修正](https://github.com/5git18/tab-extract/issues/1#issuecomment-8187010151) | F1538 · 改框 | 69 | F1538–1587 改看鼓台右前、麦架旁的持琴人。可在同一帧对照新旧框。 |
+| [53 小节起的变速与泛音](https://github.com/5git18/tab-extract/issues/1#issuecomment-8185916182) | 53 · 泛音 | 14、15、70 | 从 80.763 秒开始，4/4，每拍四格。第 53–58 小节试自然泛音，触点待核。 |
+| 短奏和快速交替 | 59 · 短奏、67 · 交替 | 15–17、71、72 | 59·1 至 64·2 有 22 次带音高的短音。64·3 起放开。第 67 小节有快速往返的近景。 |
+
+**两份定速试奏谱**　[178 → 187 BPM](https://github.com/5git18/tab-extract/raw/main/opening-68/tempo-178-187.musicxml)　[178 → 188 BPM](https://github.com/5git18/tab-extract/raw/main/opening-68/tempo-178-188.musicxml)。两份 MusicXML 都保留前 56 小节和全部音符。这里把 64.5 理解为第 64 小节第 3 拍。分界前后原片平均约 187.15 和 187.37 BPM，若前段固定 178，走到分界会晚约 494 毫秒。因此默认跟谱仍用原片拍点。详见 [逐拍误差](opening-68/tempo-trial.csv) 和 [原混与鼓轨的 22 个低频峰](opening-68/kick-check.csv)。
+
+**如何判断扫弦**　第 31 小节的 [手臂往返](opening-68/arm31.csv) 与 [声音变化](opening-68/pulse-check.csv) 都支持十六分试扫。上一版只留 3 次，合并过多。本次记 16 个候选，远景无法确认每一次触弦。到第 32 小节前半，快速重复明显减弱。第 25–32 小节合计 27 个保留起点和 21 个候选。可查 [31–32 逐格对照](opening-68/sweep.csv)、[相对前 52 小节稿的 128 格对照](opening-68/echo-review.csv)、[延迟检测与对照试验](opening-68/delay-test.csv) 和 [分窗检测](opening-68/delay-windows.csv)。
 
 ### 打印与排练
 
