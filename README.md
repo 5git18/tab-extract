@@ -6,6 +6,14 @@
 
 按 [Issue #1 更正图](https://github.com/5git18/tab-extract/issues/1#issuecomment-8210580253) 的左侧首拍，**从弱起到第 58 小节用 178 BPM，第 59 小节第一拍切到 187 BPM**，一直到第 80 小节。切换点对应原片 `00:01:28.445`。录音的前段已经有速度变化，另附逐拍对齐的现场版。
 
+### Guitar Pro
+
+**[下载定速版 score.gp](https://github.com/5git18/tab-extract/raw/main/complete/score.gp)**　[下载含开场的现场版 whole.gp](https://github.com/5git18/tab-extract/raw/main/complete/whole.gp)　[弦品、速度与使用说明](complete/README.md#guitar-pro-文件)
+
+按原谱小节号练习请选 `score.gp`，四轨均可编辑。两拍弱起之后是第 1–80 小节，段标 `59` 的第一拍切至 187 BPM。两把吉他已设置 Capo 1。第 16 小节 3& 的贝斯 Eb1 暂配四弦 2 品，八度和实际弦位待核。
+
+`whole.gp` 从录音零点开始，包含自由计时开场和尾响，主体按原声逐拍变速。前面另有三段开场和弱起，第 63 栏的段标 `59` 对应 PDF 第 59 小节。两份文件也已收入 ZIP 和跟谱页的「谱表下载」。
+
 ### 先试切换点
 
 1. 把 `practice.html` 保存到本机，用 Chrome 或 Edge 打开。可以直接看四声部谱和逐帧图。
