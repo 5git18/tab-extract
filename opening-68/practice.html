@@ -195,7 +195,7 @@ body.focus #viewNav,body.focus #miniFilm{display:none}body.focus[data-page=score
 </style></head>
 <body data-page="score"><main>
 <header>
- <div><div class="brand">Live in Korea　/　Intro</div><div class="title"><h1>四声部跟谱</h1><span class="dim">两拍弱起 + 68 小节 · 4/4 · ♩ 178 → 187 · 修订&nbsp;2</span></div></div>
+ <div><div class="brand">Live in Korea　/　Intro</div><div class="title"><h1>四声部跟谱</h1><span class="dim">两拍弱起 + 68 小节 · 4/4 · ♩ 178 → 187 · 修订&nbsp;2.1</span></div></div>
  <div class="headerRight"><a class="pill" href="score.pdf" target="_blank" rel="noopener">合订谱 ↗</a><label class="picker">添加原片或分轨<input multiple id="file" type="file" accept="audio/*,video/*,.wav,.mp4,.flac" aria-label="添加本机原片或分轨，支持多选"></label></div>
 </header>
 <div id="viewNav" role="group" aria-label="页面视图"><div class="viewTabs">
@@ -493,7 +493,7 @@ function seek(t){
  sync(t);if(ready && Math.abs(media.currentTime*1000-elapsed)>.9)media.currentTime=elapsed/1000;ms0=performance.now();at0=elapsed;matchRef(true)
 }
 function moveBar(j){seek(first(starts[Math.max(0,Math.min(68,j))]))}
-function halt(){playing=false;playId++;cancelAnimationFrame(raf);media.pause();ref.pause();updateButton()}
+function halt(){playing=false;playId++;cancelAnimationFrame(raf);media.pause();ref.pause();matchRef(true);updateButton()}
 function tick(){
  if(!playing)return;
  let t=ready?media.currentTime*1000:at0+(performance.now()-ms0)*rate;
@@ -513,7 +513,7 @@ async function toggle(){
    if(ac&&ac.state==='suspended')await ac.resume();
    if(token!==playId)return;
    if(Math.abs(media.currentTime*1000-elapsed)>35)media.currentTime=elapsed/1000;
-   media.playbackRate=rate;playing=true;updateButton();await media.play();
+   media.playbackRate=rate;playing=true;updateButton();const waitMedia=media.play();matchRef(true);await waitMedia;
   }
   if(token!==playId)return;
   playing=true;ms0=performance.now();at0=elapsed;updateButton();tick()
@@ -596,11 +596,24 @@ function clearRef(){
  if(refURL){ref.removeAttribute('src');ref.load();URL.revokeObjectURL(refURL)}
  refURL='';refFile=null;deck.classList.remove('hasRef')
 }
+let refTuneAt=0;
 function matchRef(force=false){
  if(!refReady||!ready||media.videoWidth)return;
- ref.playbackRate=rate;
- if(force||(!ref.seeking&&Math.abs(ref.currentTime*1000-elapsed)>75))ref.currentTime=elapsed/1000;
- if(!playing||media.paused){ref.pause();return}
+ const running=playing&&!media.paused,now=performance.now();
+ const target=running&&!force?media.currentTime*1000:elapsed;
+ const lag=target-ref.currentTime*1000,distance=Math.abs(lag);
+ const slipped=distance>125&&!ref.seeking&&now>=refTuneAt;
+ if(force||!running||slipped){
+  if(distance>1)ref.currentTime=target/1000;
+  ref.playbackRate=rate;
+  refTuneAt=now+(slipped&&!force?240:85)
+ }else if(!ref.seeking&&ref.readyState>=2&&now>=refTuneAt){
+  // Keep the selected audio as the master clock. Correct the muted picture only.
+  const limit=rate*.12,trim=distance<=10?0:Math.max(-limit,Math.min(limit,lag/205));
+  if(Math.abs(ref.playbackRate-rate-trim)>.003)ref.playbackRate=rate+trim;
+  refTuneAt=now+85
+ }
+ if(!running){ref.pause();return}
  if(ref.paused&&ref.readyState>=1)ref.play().catch(()=>{if(refReady&&playing&&ref.paused&&!ref.seeking)msg('视频同步暂停，可重新播放或切回原视频。',true)})
 }
 function attachRef(){
